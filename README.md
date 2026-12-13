@@ -1,10 +1,21 @@
-# Interpretador-Comandos-Marie
-Interpretador de Comandos Assembly desenvolvido com o conjunto de instruções Marie utilizando o interpretador: https://marie.js.org/
+# Interpretador de comandos MARIE
 
-- O programa deve executado em um simulador de instruções Marie, preferencialmente no editor Online em que foi escrito (Marie.js)
+![Assembly](https://img.shields.io/badge/Assembly-informational?style=flat-square) ![MARIE](https://img.shields.io/badge/MARIE-informational?style=flat-square)
 
-- No programa sem alterações está simulada um possível conjunto de instruções e uma interpretação de cada uma delas, com apenas uma única saída (output) simulando o resultado após toda a execução. 
+Trabalho da disciplina de **Organização de Computadores** (UFMS): um interpretador de instruções escrito no próprio Assembly da arquitetura didática **MARIE**.
 
-- Para alterar as instruções interpretadas basta alterar os valores contidos nos labels (Opcode + número do opcode) e endereços (Endereço + número do endereço), ou ainda escrever mais instruções para um possível programa que será interpretado.
+## Como executar
+1. Abra o simulador [MARIE.js](https://marie.js.org/).
+2. Carregue `Trabalho OC.mas` e execute.
 
-- Antes de qualquer alteração é necessário perceber que os endereços de memória utilizados na interpretação do programa estão localizados nas últimas linhas e que cada alteração na quantidade de linhas influenciará em seus respectivos endereços de memória.
+O programa já traz um conjunto de instruções de exemplo e mostra o resultado no output ao final.
+
+## Como alterar as instruções
+Mude os valores dos labels `Opcode<n>` e `Endereço<n>`, ou acrescente novas instruções. Os endereços de memória usados ficam nas últimas linhas, e mudar a quantidade de linhas altera esses endereços.
+
+O relatório está em `Relatório do Trabalho.pdf`.
+
+---
+
+Feito por **Gabriel Cardoso** · [LinkedIn](https://www.linkedin.com/in/gabriel-cardoso-b970a71a2)
+
